@@ -1938,6 +1938,7 @@ input::-moz-focus-inner {
   background-image: url(../images/hero-pic.jpg);
   background-size: cover;
   position: absolute;
+  filter: grayscale(100%);
   top: 20%;
   right: 0;
   bottom: 0;
@@ -2197,6 +2198,7 @@ input::-moz-focus-inner {
   -moz-columns: 2 360px;
   columns: 2 360px;
   column-gap: 64px;
+  text-align: justify;
 }
 
 .about-me__buttons {
